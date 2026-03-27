@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic-settings
+python-dotenv
+google-generativeai
+pytest
+pypdf
+python-docx
+openai
